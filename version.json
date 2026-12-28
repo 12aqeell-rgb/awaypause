@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/12aqeell-rgb/awaypause/releases/download/v1.4/AwayPause.apk",
-  "notes": "Technical fixes: Saelvo switch par movie background mein nahi chalegi, call par pause, andhere ki warning, subtitle file support."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/12aqeell-rgb/awaypause/releases/download/v1.5/AwayPause.apk",
+  "notes": "Movie ab andhere mein bhi chalegi. Chehra na dikhe to sirf warning, pause nahi."
 }
